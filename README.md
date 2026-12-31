@@ -2,28 +2,48 @@
 
 <img align="right" alt="avatar" height="150" style="border-radius: 50%;" src="avatar.gif">
 
-- ✨ Tenho 20 anos
-- 🔭 Em busca do primeiro emprego
+- ✨ Tenho 21 anos
+- 🔭 Em busca de um estágio
 - 🌱 Curso Sistemas de Informação na FSA
 
-[![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red)](mailto:andressarosacruz109@gmail.com)
+<br>
 
 <p align="left">
-  <a href="https://github.com/Andr3ssa18">
-    <img src="https://streak-stats.demolab.com/?user=Andr3ssa18&theme=dracula&hide_border=false" alt="Sequência de contribuições" style="max-width: 100%; height: auto;" />
+  <a href="mailto:andressarosacruz109@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-282a36?style=for-the-badge&logo=gmail&logoColor=ff5555" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/andressa-rosa-cruz/">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-282a36?style=for-the-badge&logo=linkedin&logoColor=8be9fd" alt="LinkedIn" />
   </a>
 </p>
 
-<p align="left">
-  <a href="https://github.com/Andr3ssa18">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Andr3ssa18&theme=dracula" alt="Resumo do perfil" height="170" /> </a>
-</p>
+---
+
+### Stack principal
 
 <p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,npm,python,java,mysql,git,github&theme=dark&perline=11" alt="Stack principal" />
+</p>
+
+
+---
+
+<p align="center">
   <a href="https://github.com/Andr3ssa18">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Andr3ssa18&theme=dracula" alt="Linguagem com mais commits" height="170" />
+    <img src="https://streak-stats.demolab.com/?user=Andr3ssa18&theme=dracula&hide_border=true" alt="Sequência de contribuições" height="175" />
+  </a>
+  <a href="https://github.com/Andr3ssa18">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Andr3ssa18&theme=dracula" alt="Linguagem com mais commits" height="175" />
   </a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/Andr3ssa18">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Andr3ssa18&theme=dracula" alt="Resumo do perfil" width="820" />
+  </a>
+</p>
+
+---
 
 <picture>
   <source
