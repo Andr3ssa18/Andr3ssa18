@@ -1,18 +1,26 @@
 # Olá! Eu sou a Andressa Rosa
 
-<div style="position: fixed; bottom: 0; left: 0;">
-    <img align="right" alt="avatar" height="150" style="border-radius:200px;" src="avatar.gif">
-</div>
+<img align="right" alt="avatar" height="150" style="border-radius: 50%;" src="avatar.gif">
 
-- ✨ tenho 20 anos
+- ✨ Tenho 20 anos
 - 🔭 Em busca do primeiro emprego
 - 🌱 Curso Sistemas de Informação na FSA
 
-  [![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red)](mailto:andressarosacruz109@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red)](mailto:andressarosacruz109@gmail.com)
 
-<div>
+<p align="left">
   <a href="https://github.com/Andr3ssa18">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Andr3ssa18&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andr3ssa18&layout=compact&langs_count=16&theme=dracula"/>
-  </a>   
-</div>
+    <img src="https://streak-stats.demolab.com/?user=Andr3ssa18&theme=dracula&hide_border=false" alt="Sequência de contribuições" style="max-width: 100%; height: auto;" />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://github.com/Andr3ssa18">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Andr3ssa18&theme=dracula" alt="Resumo do perfil" height="170" /> </a>
+</p>
+
+<p align="left">
+  <a href="https://github.com/Andr3ssa18">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Andr3ssa18&theme=dracula" alt="Linguagem com mais commits" height="170" />
+  </a>
+</p>
